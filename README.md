@@ -101,4 +101,4 @@ Buka alamat yang muncul di terminal (biasanya `http://localhost:3000` atau `http
 ## 👤 Pembuat
 
 **Muhammad Haqqi Nazili**, Teknologi Informasi, Institut Teknologi Sepuluh Nopember (ITS)
-GitHub: Nazil-h(https://github.com/Nazil-h)
+GitHub: [Nazil-h](https://github.com/Nazil-h)
