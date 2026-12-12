@@ -43,20 +43,20 @@ Tawar Cerdas menerima **foto barang** dan **harga yang diminta penjual**, lalu A
 
 ## 🛠️ Teknologi
 
-- **AI:** Google Gemini API (input gambar, output JSON terstruktur)
-- **Pengembangan:** Google AI Studio (Build mode)
-- **Hosting:** Google Cloud Run
-- **Antarmuka:** Web responsif, mobile-first
-
-> Sesuaikan daftar ini dengan framework yang benar-benar digenerate di proyekmu (misalnya React, Vite, Node.js).
+| Lapisan | Teknologi |
+| --- | --- |
+| **AI** | Google Gemini API melalui SDK `@google/genai` (input gambar, output JSON terstruktur) |
+| **Frontend** | React 19, TypeScript, Vite, Tailwind CSS 4, Lucide React (ikon), Motion (animasi) |
+| **Backend** | Node.js, Express, TypeScript (dijalankan dengan `tsx`), `dotenv` |
+| **Pengembangan** | Google AI Studio (Build mode) |
+| **Hosting** | Google Cloud Run |
+| **Antarmuka** | Web responsif, mobile-first |
 
 ## 🚀 Menjalankan Secara Lokal
 
-> Sesuaikan perintah di bawah dengan struktur proyekmu (cek `package.json` atau berkas konfigurasi lain).
-
 **Prasyarat**
 
-- Node.js (versi terbaru yang stabil)
+- Node.js (versi LTS terbaru) dan npm
 - API key Gemini dari [Google AI Studio](https://aistudio.google.com)
 
 **Langkah**
@@ -73,11 +73,20 @@ npm install
 cp .env.example .env
 # lalu isi GEMINI_API_KEY di berkas .env
 
-# 4. Jalankan
+# 4. Jalankan mode pengembangan (server Express + Vite)
 npm run dev
 ```
 
-Buka alamat yang muncul di terminal (biasanya `http://localhost:3000` atau `http://localhost:5173`).
+Buka alamat yang muncul di terminal (cek nilai `PORT` di `server.ts`, misalnya `http://localhost:3000`).
+
+**Perintah lain**
+
+| Perintah | Fungsi |
+| --- | --- |
+| `npm run build` | Membangun frontend untuk produksi (`vite build`) |
+| `npm run start` | Menjalankan server |
+| `npm run lint` | Memeriksa tipe TypeScript (`tsc --noEmit`) |
+| `npm run clean` | Menghapus hasil build |
 
 ## 🔐 Keamanan
 
@@ -100,5 +109,5 @@ Buka alamat yang muncul di terminal (biasanya `http://localhost:3000` atau `http
 
 ## 👤 Pembuat
 
-**Muhammad Haqqi Nazili**, Teknologi Informasi, Institut Teknologi Sepuluh Nopember (ITS)
-GitHub: [Nazil-h](https://github.com/Nazil-h)
+**[Muhammad Haqqi Nazili]**, Teknologi Informasi, Institut Teknologi Sepuluh Nopember (ITS)
+GitHub: [@Nazil-h](https://github.com/Nazil-h)
