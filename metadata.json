@@ -1,0 +1,8 @@
+{
+  "name": "Tawar Cerdas",
+  "description": "Asisten pembeli barang bekas: cek kewajaran harga, nilai kondisi dari foto, susun skrip tawar, dan panduan tanya penjual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
